@@ -44,6 +44,12 @@ export function Navbar() {
             Privacy Policy
           </Link>
           <Link
+            href="/delete-account"
+            className="hidden rounded-full px-3 py-1.5 transition hover:bg-[var(--surface-muted)] hover:text-[var(--text-primary)] md:inline-block"
+          >
+            Delete Account
+          </Link>
+          <Link
             href="/terms"
             className="rounded-full px-3 py-1.5 transition hover:bg-[var(--surface-muted)] hover:text-[var(--text-primary)]"
           >

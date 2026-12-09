@@ -20,6 +20,12 @@ export function Footer() {
           <Link href="/privacy" className="transition hover:text-[var(--text-primary)]">
             Privacy Policy
           </Link>
+          <Link href="/delete-account" className="transition hover:text-[var(--text-primary)]">
+            Delete Account
+          </Link>
+          <Link href="/delete-data" className="transition hover:text-[var(--text-primary)]">
+            Delete Data
+          </Link>
           <Link href="/terms" className="transition hover:text-[var(--text-primary)]">
             Terms of Service
           </Link>

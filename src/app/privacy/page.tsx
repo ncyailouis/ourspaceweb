@@ -133,7 +133,16 @@ export default function PrivacyPolicyPage() {
                 <li>
                   <strong>Deleting Your Account:</strong> Choosing{" "}
                   <em>Settings → Delete Account</em> permanently removes your
-                  authentication account and profile from Supabase.
+                  authentication account and profile from Supabase. You may also
+                  submit a web deletion request anytime at{" "}
+                  <Link href="/delete-account" className="font-semibold text-[var(--primary)] underline">
+                    /delete-account
+                  </Link>{" "}
+                  or request partial data removal without closing your account at{" "}
+                  <Link href="/delete-data" className="font-semibold text-[var(--primary)] underline">
+                    /delete-data
+                  </Link>
+                  .
                 </li>
               </ul>
             </section>
